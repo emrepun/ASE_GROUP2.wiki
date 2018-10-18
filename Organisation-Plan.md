@@ -1,5 +1,4 @@
 # Organisation Plan
-# **Organ**
 
 ## Roles
 
