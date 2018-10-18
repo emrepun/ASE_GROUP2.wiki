@@ -1,4 +1,5 @@
 # Organisation Plan
+# **Organ**
 
 ## Roles
 
@@ -80,6 +81,8 @@ Milestones will set as the deliverance of each deliverable across the duration o
 Smaller deadlines will be set to ensure that each milestone is met within good time.
 Each milestone can be considered an epic which itself can be broken down into its component tasks. This will be facilitated using Waffle.io Kanban boards integrated with GitHub.
 
+To facilitate the automation available in Waffle.io all new found requirements and tasks will first be recorded in GitHub as issues (tagged as an enhancement unless inappropriate). This will allow automated Kanban card movements as pull requests are created and issues are resolved
+
 ### Kanban Structure
 
 Each Kanban board will have the following structure (some columns may be of less importance when considering documentation and not code):
@@ -93,11 +96,20 @@ Each Kanban board will have the following structure (some columns may be of less
 
 ### Code Standards
 
+The development teams will adopt a universal coding standard. A part of code review will be to ensure that these standards are met
+
+Enforcing these standards will ensure that code is readable across all members of the team
+
+These coding standards will be available through project Wiki as integrated into GitHub making them easily accessible by all members of the team
+
+A pull request will not be approved if it fails to conform to these coding standards
 
 ### Branching Standards
-With this as a base, we can use a more specific naming convention for each task
 
-Using the GitHub 'Issues' tab, each issue is given a number. Using that number, the task title (perhaps abbreviated if too wordy) and the task assignee's name is appended at the end
+The GitFlow Branching model will be used as a base
+With this as a base, a more specific naming convention can be utilised for each task
+
+Using the GitHub 'Issues' tab, each issue is given a number. Using that number, the task title (perhaps abbreviated if too verbose) and the task assignee's name a branch name can be formed
 
 A sample branch name would be #42_Task-name-here_robert
 
