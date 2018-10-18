@@ -31,7 +31,7 @@ To prevent conflict before it arises the following procedure should be followed:
 
 Each meeting will have a structured agenda
 
-###Agenda Structure
+### Agenda Structure
 
 1. Interesting progress since last meeting (summarised by each team in 20 seconds)
 2. What is halting your progress since last meeting (summarised by each team in 20 seconds)
