@@ -41,6 +41,7 @@ Each meeting will have a structured agenda
 5. Opportunity for discussion around points submitted to be part of the agenda before the meeting
 6. Meetings should not last longer than 15 minutes
 
+
 Each team should also partake in small meeting several times a week, this can be in person or facilitated through a virtual chat medium (Discord)
 
 Each member should provide a succinct answer to what they have achieved, this should be no more than the relevant tag heading of a given task on the Kanban board
