@@ -1,7 +1,7 @@
-#Requirements
+# Requirements
 
 
-##1. Front End
+## 1. Front End
 
 1. The application should communicate with a server
 
@@ -12,14 +12,14 @@
 4. The application should identify the phone it is operating on to the server when information is sent to the server
 
 
-##2. Back End
+## 2. Back End
 
 1. The server should write the GPS data it receives to a file or database
 
 2. The server should be able to handle multiple clients
 
 
-##3. To be clarified
+## 3. To be clarified
 
 1. Define home?
 
@@ -30,7 +30,7 @@
 4. Define regularly
 
 
-##4 Consideration
+## 4 Consideration
 
 1. Mechanism for recording:
 * when a service is requested
