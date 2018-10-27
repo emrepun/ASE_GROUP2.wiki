@@ -52,7 +52,7 @@ There will be at least 4 activities involved in this app. Those are:
 All overlaying colors should have opacity of 20% or alpha of 50.
 
 ### Font
-Font used is Montserrat 500.
+Font used is Montserrat 500 for Android and Helvetica (maybe?) for iOS.
 
 ### Corner radius
 All rounded corner objects should have radius of 14dp.
