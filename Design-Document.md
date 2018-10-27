@@ -51,5 +51,8 @@ There will be at least 4 activities involved in this app. Those are:
 ### Opacity 
 All overlaying colors should have opacity of 20% or alpha of 50.
 
+### Font
+Font used is Montserrat 500.
+
 ### Corner radius
 All rounded corner objects should have radius of 14dp.
