@@ -14,7 +14,7 @@ The app will be able to provide a simple authentication (most likely with email 
 
 ## 2. Architectural Design
 ### 2.1 [DIAGRAMS]
-[feel free to put your use case/sequence diagrams here]
+![Task 3 sequence diagram](https://i.imgur.com/njeAWkE.png)
 
 ## 3. Interface Design
 ### 3.1. Prototype
