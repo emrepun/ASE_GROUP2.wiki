@@ -13,7 +13,8 @@ The app will be able to provide a simple authentication (most likely with email 
 * Log out
 
 ## 2. Architectural Design
-### 2.1 [DIAGRAMS]
+### 2.1 Diagrams
+Task 3 sequence diagram:
 ![Task 3 sequence diagram](https://i.imgur.com/njeAWkE.png)
 
 ## 3. Interface Design
