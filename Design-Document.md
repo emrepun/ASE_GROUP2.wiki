@@ -18,7 +18,7 @@ Task 3 Sequence Diagram:
 ![Task 3 sequence diagram](https://i.imgur.com/njeAWkE.png)
 
 Task 3 Use Case Diagram:
-![Task 3 use case diagram](https://imgur.com/a/xr3O9JX.png)
+![Task 3 use case diagram](https://i.imgur.com/a/xr3O9JX.png)
 
 ## 3. Interface Design
 ### 3.1. Prototype
