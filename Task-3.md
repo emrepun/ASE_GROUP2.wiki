@@ -30,7 +30,7 @@
 4. Define regularly
 
 
-## 4 Consideration
+## 4. Consideration
 
 1. Mechanism for recording:
 * when a service is requested
@@ -42,7 +42,7 @@
 * Run application with services turned off
 
 
-## Retrospective
+## 5. Retrospective
 
 https://funretro.io/publicboard/hB9CRhnaR9cCQs5jY1Kxc1GYgVj2/adb820d5-d93f-4a94-8836-460d3e48699a
 
