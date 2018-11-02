@@ -6,10 +6,9 @@
 3. The application should automatically display Price Paid Data
 4. The Price Paid Data displayed should be for property sales close to the phone's location
 5. The application could overlay a heat map on top of a map to show Price Paid Data information
-6. The application could convert UK post-code information into latitude/longitude
- co-ordinates
+6. The application could convert UK post-code information into latitude/longitude co-ordinates
 
-##**2. Backend**
+## **2. Backend**
 1. The application could do some pre-computation at server level
 2. The application could use the full "Paid Price" dataset
 3. The application could convert UK post-code information into latitude/longitude co-ordinates
