@@ -1,15 +1,15 @@
-# Requirements Analysis
+# Requirements
 
-**Frontend**
-* The application should be a phone application
-* The application should detect the phone's location
-* The application should automatically display Price Paid Data
-* The Price Paid Data displayed should be for property sales close to the phone's location
-* The application could overlay a heat map on top of a map to show Price Paid Data information
-* The application could convert UK post-code information into latitude/longitude
+## **1. Frontend**
+1. The application should be a phone application
+2. The application should detect the phone's location
+3. The application should automatically display Price Paid Data
+4. The Price Paid Data displayed should be for property sales close to the phone's location
+5. The application could overlay a heat map on top of a map to show Price Paid Data information
+6. The application could convert UK post-code information into latitude/longitude
  co-ordinates
 
-**Backend**
-* The application could do some pre-computation at server level
-* The application could use the full "Paid Price" dataset
-* The application could convert UK post-code information into latitude/longitude co-ordinates
+## **2. Backend**
+1. The application could do some pre-computation at server level
+2. The application could use the full "Paid Price" dataset
+3. The application could convert UK post-code information into latitude/longitude co-ordinates
