@@ -9,7 +9,7 @@
 6. The application could convert UK post-code information into latitude/longitude
  co-ordinates
 
-## **2. Backend**
+##**2. Backend**
 1. The application could do some pre-computation at server level
 2. The application could use the full "Paid Price" dataset
 3. The application could convert UK post-code information into latitude/longitude co-ordinates
