@@ -15,4 +15,4 @@
 * Heatmaps in iOS and Android
 
 # Week 3
-## BUFFER
+**BUFFER**
