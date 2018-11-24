@@ -8,6 +8,7 @@
     OPTIONAL
     Radius in km around a point, can be decimal
  _Examples_
+
     example.url/api/pcprices/50.8370841/-0.1253785/0.5
     example.url/api/pcprices/50.83708/-0.12537
 
@@ -16,6 +17,7 @@
  #### postcode
     Postcode in question
  _Examples_
+
     example.url/average/BN2 4RA
     example.url/average/bn2%203qe _(%20 = space)_
 
@@ -24,6 +26,7 @@
  ### postcode
     Postcode in question
  _Examples_
+
     example.url/addresses/BN2 4RA
     example.url/addresses/bn2%203qe _(%20 = space)_
 
@@ -37,5 +40,6 @@
     OPTIONAL
     Radius in km around a point, can be decimal
  _Examples_
+
     example.url/postcodes/50.8370841/-0.1253785/0.5
     example.url/postcodes/50.83708/-0.12537
