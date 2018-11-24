@@ -30,7 +30,7 @@
     example.url/addresses/BN2 4RA
     example.url/addresses/bn2%203qe _(%20 = space)_
 
-## /postcodes/_latitude_/_longitude_
+## /api/postcodes/_latitude_/_longitude_
  **Endpoint to receive the postcodes (and nothing else) at a geocoordinate**
  #### latitude
     Latitude of point 
