@@ -36,10 +36,7 @@
     Latitude of point 
  #### longitude
     Longitude of point
- #### radius
-    OPTIONAL
-    Radius in km around a point, can be decimal
  _Examples_
 
-    example.url/postcodes/50.8370841/-0.1253785/0.5
+    example.url/postcodes/50.8370841/-0.1253785/
     example.url/postcodes/50.83708/-0.12537
